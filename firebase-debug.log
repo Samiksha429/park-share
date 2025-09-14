@@ -1,0 +1,233 @@
+[debug] [2025-09-13T19:52:41.265Z] ----------------------------------------------------------------------
+[debug] [2025-09-13T19:52:41.270Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Samiksha\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-13T19:52:41.271Z] CLI Version:   14.16.0
+[debug] [2025-09-13T19:52:41.271Z] Platform:      win32
+[debug] [2025-09-13T19:52:41.271Z] Node Version:  v22.19.0
+[debug] [2025-09-13T19:52:41.271Z] Time:          Sun Sep 14 2025 01:22:41 GMT+0530 (India Standard Time)
+[debug] [2025-09-13T19:52:41.272Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-13T19:52:41.281Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-13T19:52:41.282Z] > authorizing via signed-in user (samikshak294@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Samiksha\OneDrive\Desktop\park karo
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-09-13T19:54:49.177Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\Samiksha\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:519:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1132:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:531:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-13T19:55:07.472Z] ----------------------------------------------------------------------
+[debug] [2025-09-13T19:55:07.476Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Samiksha\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-13T19:55:07.477Z] CLI Version:   14.16.0
+[debug] [2025-09-13T19:55:07.477Z] Platform:      win32
+[debug] [2025-09-13T19:55:07.477Z] Node Version:  v22.19.0
+[debug] [2025-09-13T19:55:07.478Z] Time:          Sun Sep 14 2025 01:25:07 GMT+0530 (India Standard Time)
+[debug] [2025-09-13T19:55:07.478Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-13T19:55:07.487Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-13T19:55:07.487Z] > authorizing via signed-in user (samikshak294@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Samiksha\OneDrive\Desktop\park karo
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-09-13T19:57:01.273Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\Samiksha\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:519:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1132:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:531:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-13T19:57:23.831Z] ----------------------------------------------------------------------
+[debug] [2025-09-13T19:57:23.835Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Samiksha\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-13T19:57:23.836Z] CLI Version:   14.16.0
+[debug] [2025-09-13T19:57:23.836Z] Platform:      win32
+[debug] [2025-09-13T19:57:23.836Z] Node Version:  v22.19.0
+[debug] [2025-09-13T19:57:23.837Z] Time:          Sun Sep 14 2025 01:27:23 GMT+0530 (India Standard Time)
+[debug] [2025-09-13T19:57:23.837Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-13T19:57:23.844Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-13T19:57:23.845Z] > authorizing via signed-in user (samikshak294@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Samiksha\OneDrive\Desktop\park karo
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-09-13T19:59:07.386Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T19:59:07.392Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T19:59:07.398Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-09-13T19:59:08.477Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-09-13T19:59:08.478Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] i  Using project park-karo-294 (park karo) 
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2025-09-13T19:59:14.814Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T19:59:14.814Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T19:59:14.814Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/firestore.googleapis.com [none]
+[debug] [2025-09-13T19:59:14.815Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/firestore.googleapis.com x-goog-quota-user=projects/park-karo-294
+[debug] [2025-09-13T19:59:16.558Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/firestore.googleapis.com 200
+[debug] [2025-09-13T19:59:16.558Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/firestore.googleapis.com [omitted]
+[info] +  firestore: required API firestore.googleapis.com is enabled 
+[debug] [2025-09-13T19:59:16.575Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T19:59:16.575Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T19:59:16.576Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases [none]
+[debug] [2025-09-13T19:59:17.390Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases 200
+[debug] [2025-09-13T19:59:17.391Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases {"databases":[{"name":"projects/park-karo-294/databases/(default)","uid":"db0b40f8-2bec-44f3-b161-08e76fd66b58","createTime":"2025-09-13T14:18:51.758960Z","updateTime":"2025-09-13T14:18:51.758960Z","locationId":"asia-south1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-09-13T18:59:17.756489Z","appEngineIntegrationMode":"DISABLED","keyPrefix":"j","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"etag":"IJmex6TD1o8DMOu/wtKs1o8D"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-09-13T20:00:16.665Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:16.665Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:16.666Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/park-karo-294/releases pageSize=10&pageToken=
+[debug] [2025-09-13T20:00:17.073Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/park-karo-294/releases 200
+[debug] [2025-09-13T20:00:17.074Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/park-karo-294/releases {"releases":[{"name":"projects/park-karo-294/releases/cloud.firestore","rulesetName":"projects/park-karo-294/rulesets/e7828b00-8a45-4685-b30a-dbef6251c6d5","createTime":"2025-09-13T19:15:46.518515Z","updateTime":"2025-09-13T19:19:11.422932Z"}]}
+[debug] [2025-09-13T20:00:17.074Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:17.074Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:17.075Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/park-karo-294/rulesets/e7828b00-8a45-4685-b30a-dbef6251c6d5 [none]
+[debug] [2025-09-13T20:00:18.384Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/park-karo-294/rulesets/e7828b00-8a45-4685-b30a-dbef6251c6d5 200
+[debug] [2025-09-13T20:00:18.385Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/park-karo-294/rulesets/e7828b00-8a45-4685-b30a-dbef6251c6d5 [omitted]
+[info] i  Downloaded the existing Firestore Security Rules from the Firebase console 
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-09-13T20:00:37.810Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:37.810Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:37.811Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:37.811Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:37.811Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-09-13T20:00:37.815Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-09-13T20:00:38.030Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-09-13T20:00:38.030Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases/(default)/collectionGroups/-/indexes {}
+[debug] [2025-09-13T20:00:38.035Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-09-13T20:00:38.036Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/park-karo-294/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/park-karo-294/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[info] i  Downloaded the existing Firestore indexes from the Firebase console 
+[info] +  Wrote firestore.rules 
+[info] +  Wrote firestore.indexes.json 
+[info] 
+=== Functions Setup
+[debug] [2025-09-13T20:00:38.203Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-13T20:00:38.204Z] > authorizing via signed-in user (samikshak294@gmail.com)
+[debug] [2025-09-13T20:00:38.204Z] [iam] checking project park-karo-294 for permissions ["firebase.projects.get"]
+[debug] [2025-09-13T20:00:38.205Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:38.205Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:38.205Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/park-karo-294:testIamPermissions [none]
+[debug] [2025-09-13T20:00:38.205Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/park-karo-294:testIamPermissions x-goog-quota-user=projects/park-karo-294
+[debug] [2025-09-13T20:00:38.205Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/park-karo-294:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-09-13T20:00:39.708Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/park-karo-294:testIamPermissions 200
+[debug] [2025-09-13T20:00:39.708Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/park-karo-294:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-09-13T20:00:39.709Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:39.710Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:39.710Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:39.710Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:39.711Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-09-13T20:00:39.711Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/park-karo-294
+[debug] [2025-09-13T20:00:39.716Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-09-13T20:00:39.716Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/park-karo-294
+[debug] [2025-09-13T20:00:41.472Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/runtimeconfig.googleapis.com 200
+[debug] [2025-09-13T20:00:41.473Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-09-13T20:00:41.499Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com 200
+[debug] [2025-09-13T20:00:41.499Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-09-13T20:00:41.500Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:41.500Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:00:41.500Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com:enable [none]
+[debug] [2025-09-13T20:00:41.501Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com:enable x-goog-quota-user=projects/park-karo-294
+[debug] [2025-09-13T20:00:42.102Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com:enable 200
+[debug] [2025-09-13T20:00:42.102Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/park-karo-294/services/cloudfunctions.googleapis.com:enable [omitted]
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] i  Skipping write of functions/package.json 
+[info] i  Skipping write of functions/index.js 
+[info] +  Wrote functions/.gitignore 
+[info] 
+=== Hosting Setup
+[debug] [2025-09-13T20:03:25.593Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:03:25.593Z] Checked if tokens are valid: true, expires at: 1757796398649
+[debug] [2025-09-13T20:03:25.593Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/park-karo-294 [none]
+[debug] [2025-09-13T20:03:26.363Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/park-karo-294 200
+[debug] [2025-09-13T20:03:26.363Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/park-karo-294 {"projectId":"park-karo-294","projectNumber":"604730580874","displayName":"park karo","name":"projects/park-karo-294","resources":{"hostingSite":"park-karo-294"},"state":"ACTIVE","etag":"1_d22f97fc-fcf3-4fea-b041-9a61e6d5d0ef"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[debug] [2025-09-13T20:19:35.800Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (C:\Users\Samiksha\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\@inquirer\core\dist\commonjs\lib\create-prompt.js:101:37)
+    at Interface.emit (node:events:519:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1132:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:271:20)
+    at ReadStream.emit (node:events:531:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:370:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.
